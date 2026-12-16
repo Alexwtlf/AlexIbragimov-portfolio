@@ -9,7 +9,7 @@ const SKILLS = [
   { before: "Product: ", accent: "zero to launch, design-led", after: "" },
   { before: "Engineering: ", accent: "full stack, AI pipelines", after: "" },
   { before: "GTM / Growth: ", accent: "launches, lead gen, outreach, partnerships", after: "" },
-  { before: "Distribution: ", accent: "50M+ organic views", after: "" },
+  { before: "Distribution: ", accent: "200K followers, 500M+ organic views", after: "" },
 ];
 
 const HEADING_TEXT = "What I do";
